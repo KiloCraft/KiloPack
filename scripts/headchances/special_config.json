@@ -1,57 +1,58 @@
 {
     "entities": {
-        "minecraft:chicken": {
-            "name": "Chicken",
+        "minecraft:tropical_fish": {
+            "name": "Tropical Fish",
             "heads": [
                 {
-                    "note_block_sound": "minecraft:entity.chicken.ambient",
+                    "note_block_sound": "minecraft:entity.tropical_fish.ambient",
                     "profile": {
-                        "name": "Turkey",
-                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjMxMjUxYzhkYTBlYjUyZDY1NzhjNTdhMjJjMmRmMTVkMTAxYmVjZmJkZGQxOTc1MmNlY2FmZTliZmM3ZjUxNyJ9fX0="
+                        "name": "Purple Present",
+                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBiNDVjYmZiZGZiNmRjNjY5NGRlOTZkOTdkYTM2YWU3YjVmZTNjZDk0YTViMjYyNTA1NTRjNWYwMjJjYTdkMCJ9fX0="
+                    }
+                },
+                {
+                    "note_block_sound": "minecraft:entity.tropical_fish.ambient",
+                    "profile": {
+                        "name": "Lilac Present",
+                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQyOWIwNmM3YzM3Y2JkMmE3NjU5MDgyNzdmYThlYWQwZTRkYzY2YTExM2YzNDdkZTNiYWI5MWZhZGU0NjkxMiJ9fX0="
+                    }
+                },
+                {
+                    "note_block_sound": "minecraft:entity.tropical_fish.ambient",
+                    "profile": {
+                        "name": "Light Blue Present",
+                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZlMTJmZGFlMWZjZWJhNjg3OWY2NTk3OTYxMzJhN2ZmYTA4Y2Q5MmEyNmNiN2ExMDY3ZDQ5NzAzZDdiMWI0YiJ9fX0="
+                    }
+                },
+                {
+                    "note_block_sound": "minecraft:entity.tropical_fish.ambient",
+                    "profile": {
+                        "name": "Green Present",
+                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODFlNDJlMzcyNWMyYjRhZTY5MDA1ODBjNGUyYTZiODMwZjZlY2EwMjExZjdhMzY0MTQzM2ZjNjdmYmM0M2QzZiJ9fX0="
+                    }
+                },
+                {
+                    "note_block_sound": "minecraft:entity.tropical_fish.ambient",
+                    "profile": {
+                        "name": "Yellow Present",
+                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTM3NTA2MWQwOGYxZDdiMzE3Njc1YWE3ZmE4ODAwZDZmMjA2NmUwMThkOWY5MWVjZGRmOWNhZjMwNGU5N2U5MiJ9fX0="
+                    }
+                },
+                {
+                    "note_block_sound": "minecraft:entity.tropical_fish.ambient",
+                    "profile": {
+                        "name": "Red Present",
+                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTcyNmQ5ZDA2MzJlNDBiZGE1YmNmNjU4MzliYTJjYzk4YTg3YmQ2MTljNTNhZGYwMDMxMGQ2ZmM3MWYwNDJiNSJ9fX0="
                     }
                 }
             ],
-            "group": "turkey"
-        },
-        "minecraft:parrot": {
-            "name": "Parrot",
-            "heads": [
-                {
-                    "note_block_sound": "minecraft:entity.parrot.ambient",
-                    "profile": {
-                        "name": "Turkey on a Plate",
-                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA2NTU1NzA2YjY0MWZkYWY0MzZjMDc2NjNmOTIzYWZjNWVlNzIxNDZmOTAxOTVmYjMzN2I5ZGU3NjY1ODhkIn19fQ=="
-                    }
-                }
-            ],
-            "group": "turkey_plate"
-        },
-        "minecraft:allay": {
-            "name": "Allay",
-            "heads": [
-                {
-                    "note_block_sound": "minecraft:entity.allay.ambient_without_item",
-                    "profile": {
-                        "name": "Lantern",
-                        "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjVhOTkxMDQ1MDE5ZjhiODRhMDE3YWFlYzU2NTkyMzI1ZTJmNmQwZTgwMmY2YTg1MzBjNzFlZDg1MmI4MWJhOCJ9fX0="
-                    }
-                }
-            ],
-            "group": "lantern"
+            "group": "present"
         }
     },
     "groups": {
-        "turkey": {
-            "base_chance": 3,
-            "looting_chance": 1
-        },
-        "turkey_plate": {
-            "base_chance": 3,
-            "looting_chance": 3
-        },
-        "lantern": {
+        "present": {
             "base_chance": 5,
-            "looting_chance": 5
+            "looting_chance": 1
         }
     }
 }
